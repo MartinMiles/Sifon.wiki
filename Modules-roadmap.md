@@ -7,9 +7,14 @@ List of desired plugins:
 - Solr (version selector)
 
 *CLI wrappers*
-JSS commands
-Docker
+- JSS commands
+- Docker
 
 *Solr*
 - install cores
 - clean cores
+- rebuild indexes
+
+*Windows services*
+- manage IIS
+- kill/start/restart Sitecore services
