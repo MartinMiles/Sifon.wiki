@@ -6,6 +6,9 @@ List of desired plugins:
 - install SPE Remoting
 - Solr (version selector)
 
+**Security**
+- add certificates to trusted
+
 **CLI wrappers**
 - JSS commands
 - Docker
