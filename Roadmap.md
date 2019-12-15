@@ -1,4 +1,9 @@
-Desired feature list:
+**Desired feature list:**
 
 - ability to restore Sitecore backup on another clean machine
+- install with Chocolatey package manager
+
+
+
+**TODO:**
 - test with XC 9.3 on top of XP 9.3
