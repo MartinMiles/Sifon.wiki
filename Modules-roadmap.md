@@ -1,16 +1,16 @@
 List of desired plugins:
 
-*Installation*
+**Installation**
 - install packages (zip, update, WDP)
 - enable/disable Publishing Service
 - install SPE Remoting
 - Solr (version selector)
 
-*CLI wrappers*
+**CLI wrappers**
 - JSS commands
 - Docker
 
-*Solr*
+**Solr**
 - install cores
 - clean cores
 - rebuild indexes
