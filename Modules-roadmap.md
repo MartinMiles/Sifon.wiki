@@ -15,6 +15,6 @@ List of desired plugins:
 - clean cores
 - rebuild indexes
 
-*Windows services*
+**Windows services**
 - manage IIS
 - kill/start/restart Sitecore services
