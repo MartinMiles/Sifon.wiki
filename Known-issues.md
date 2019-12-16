@@ -1,0 +1,1 @@
+- Restore databases over network share is not yet supported, even if you map a drive. However, restoring just websites works well
