@@ -7,3 +7,4 @@
 
 **TODO:**
 - test with XC 9.3 on top of XP 9.3
+- version selector Shared API with version taken from a config
