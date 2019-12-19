@@ -1,0 +1,1 @@
+- On the first run, default profile and SQL server record are created, forced by Profile dialog to set values before first use
