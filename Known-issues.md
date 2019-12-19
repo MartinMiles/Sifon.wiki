@@ -1,1 +1,2 @@
 - Restore databases over network share is not yet supported, even if you map a drive. However, restoring just websites works well
+- switching between remote and local should update env. specific parameters ie. siets, solr instances, etc.
