@@ -9,4 +9,4 @@
 - version selector Shared API with version taken from a config
 - implement dependency injection (later priority)
 - plugins accessing Shared API should demand min version of Sifon
-- buy domain for website on Sitecore
+- buy domain and link to website on Sitecore, just a landing page
