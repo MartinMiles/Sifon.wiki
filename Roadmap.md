@@ -9,3 +9,4 @@
 - test with XC 9.3 on top of XP 9.3
 - version selector Shared API with version taken from a config
 - implement dependency injection (later priority)
+- plugins accessing Shared API should demand min version of Sifon
