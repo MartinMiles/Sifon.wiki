@@ -10,3 +10,4 @@
 - implement dependency injection (later priority)
 - plugins accessing Shared API should demand min version of Sifon
 - buy domain and link to website on Sitecore, just a landing page
+- add video of Sifon setup and working
