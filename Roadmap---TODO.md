@@ -12,3 +12,4 @@
 - plugins (DLL) should say whether remote is allowed (not by default)
 - buy domain and link to website on Sitecore, just a landing page
 - add video of Sifon setup and working
+- add timer / elapsed 
